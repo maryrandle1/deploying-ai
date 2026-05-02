@@ -1,0 +1,9 @@
+term,definition
+RAG,Retrieval-Augmented Generation is a pattern where an AI system retrieves external context before generating an answer.
+Finetuning,Finetuning updates model parameters to adapt a model to a specific task or style.
+Prompt engineering,Prompt engineering changes the model input to influence output without changing model weights.
+Embedding,An embedding is a vector representation of text used for semantic similarity search.
+Agent,An agent is an AI system that can plan use tools and take actions in an environment.
+Tokenization,Tokenization converts text into smaller units that a model can process.
+Function calling,Function calling lets a model choose structured tools or functions to complete a task.
+Guardrails,Guardrails are rules or checks that prevent unsafe or unwanted model behavior.
